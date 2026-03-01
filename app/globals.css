@@ -9,22 +9,22 @@
   --card-foreground: 17 24 39;
   --popover: 255 255 255;
   --popover-foreground: 17 24 39;
-  --primary: 16 185 129;
-  --primary-foreground: 240 253 250;
+  --primary: 239 68 68;
+  --primary-foreground: 254 242 242;
   --secondary: 233 236 241;
   --secondary-foreground: 17 24 39;
   --muted: 236 240 243;
   --muted-foreground: 75 85 99;
-  --accent: 209 250 229;
-  --accent-foreground: 6 78 59;
+  --accent: 255 228 230;
+  --accent-foreground: 136 19 55;
   --destructive: 239 68 68;
   --destructive-foreground: 254 242 242;
   --border: 216 221 228;
   --input: 216 221 228;
-  --ring: 16 185 129;
+  --ring: 239 68 68;
   --radius: 0.75rem;
 
-  --chart-1: #10b981;
+  --chart-1: #f43f5e;
   --chart-2: #0ea5e9;
   --chart-3: #f59e0b;
   --chart-4: #f43f5e;
@@ -38,19 +38,19 @@
   --card-foreground: 229 231 235;
   --popover: 15 23 36;
   --popover-foreground: 229 231 235;
-  --primary: 16 185 129;
-  --primary-foreground: 236 253 245;
+  --primary: 248 113 113;
+  --primary-foreground: 254 226 226;
   --secondary: 28 39 56;
   --secondary-foreground: 229 231 235;
   --muted: 28 39 56;
   --muted-foreground: 148 163 184;
-  --accent: 16 81 63;
-  --accent-foreground: 167 243 208;
+  --accent: 136 19 55;
+  --accent-foreground: 255 228 230;
   --destructive: 248 113 113;
   --destructive-foreground: 254 226 226;
   --border: 43 54 72;
   --input: 43 54 72;
-  --ring: 52 211 153;
+  --ring: 248 113 113;
 }
 
 @theme inline {
